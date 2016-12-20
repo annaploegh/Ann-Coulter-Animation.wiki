@@ -12,4 +12,6 @@ You've now made a folder called `code` in your users directory on your Mac.  Nav
 
 `cd` stands for "change directory". You are now in the `~/code` directory. 
 
-You are ready to download your Git Repository
+You are ready to download your Git Repository!  
+
+`git clone https://github.com/0kcupid/Ann-Coulter.wiki.git`
