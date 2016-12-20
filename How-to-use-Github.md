@@ -10,4 +10,6 @@ You've now made a folder called `code` in your users directory on your Mac.  Nav
 
 `cd ~/code`
 
-Now you are in the `~/code` directory. You are ready to download your Git Repository
+`cd` stands for "change directory". You are now in the `~/code` directory. 
+
+You are ready to download your Git Repository
