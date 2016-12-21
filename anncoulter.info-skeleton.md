@@ -4,7 +4,7 @@
 
 imbedded animation graphic of Ann Coulter Waving
 
-# INFO
+# INFO (landing)
 
 3 navigation tabs: "Info" "More Info" "Less Info"
 
@@ -14,7 +14,7 @@ Will host all Ann Coulter shorts
 
 3 navigation tabs: "Info" "More Info" "Less Info"
 
-Two sentence Ann Coulter Bio
+Two sentence Ann Coulter Bio. contact.
 
 # LESS INFO
 
