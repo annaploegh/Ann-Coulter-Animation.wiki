@@ -17,18 +17,27 @@ You are ready to download your Git Repository!
 `git clone https://github.com/0kcupid/Ann-Coulter.wiki.git`
 
 
-TERMINAL COMMANDS 
+# Terminal Commands 
 cd ~/ (tab tab)
+
 “code” (tab tab)
+
 “Ann” (tab tab)
+
 -git status
+
 -git diff
+
 -git add -A
+
 -git commit -m “[label for commit]”
+
 -git push origin master
 
 
 
 -git reset
+
 -git reset —hard
+
 -git pull origin master
